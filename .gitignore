@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Hugging Face & Kaggle Outputs
+processed_hindi_data/
+hindi_slm_checkpoints/
+checkpoint-*/
+final_adapter/
+*.json
+!requirements.txt
+
+# Logs
+*.log
