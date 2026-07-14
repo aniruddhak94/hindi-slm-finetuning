@@ -89,8 +89,8 @@ This project fine-tunes the **Qwen2.5-1.5B** large language model on the [TinySt
 
 ```python
 # Clone the repository
-!git clone https://github.com/aniruddhak94/hindi-slm-project.git
-%cd hindi-slm-project
+!git clone https://github.com/aniruddhak94/hindi-slm-finetuning.git
+%cd hindi-slm-finetuning
 
 # Run the full pipeline (data prep → training → inference)
 !bash run_pipeline.sh
@@ -110,8 +110,8 @@ If you prefer to run each stage individually:
 
 ```python
 # Cell 1: Setup
-!git clone https://github.com/aniruddhak94/hindi-slm-project.git
-%cd hindi-slm-project
+!git clone https://github.com/aniruddhak94/hindi-slm-finetuning.git
+%cd hindi-slm-finetuning
 !pip install -q -r requirements.txt
 ```
 
@@ -133,8 +133,8 @@ If you prefer to run each stage individually:
 ### Option 3: Run Locally (Requires GPU)
 
 ```bash
-git clone https://github.com/aniruddhak94/hindi-slm-project.git
-cd hindi-slm-project
+git clone https://github.com/aniruddhak94/hindi-slm-finetuning.git
+cd hindi-slm-finetuning
 pip install -r requirements.txt
 bash run_pipeline.sh
 ```
